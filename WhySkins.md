@@ -1,4 +1,4 @@
-[русский](ru/WhySkins)
+[русский](WhySkins-ru)
 
 Weather Notification supports skins from version 0.2.
 The skins are separate applications which can display the weather information in different ways and with different styles.
